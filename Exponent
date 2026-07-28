@@ -1,0 +1,16 @@
+#include<bits/stdc++.h>
+using namespace std;
+int exponent(int base,int power)
+{
+    if(power==0)
+    return 1;
+    
+    return base*exponent(base,power-1);
+}
+int main()
+{
+    int base,power;
+    cin>>base>>power;
+    cout<<exponent(base,power);
+    return 0;
+}
