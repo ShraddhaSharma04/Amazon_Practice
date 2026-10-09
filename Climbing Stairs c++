@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int climbStairs(int n) {
+        if(n==0||n==1) return 1;
+        if(n==2||n==3) return n;
+        int ways2=2;
+        int ways1=3;
+        int count=0;
+        for(int i=4;i<=n;i++)
+        {
+            count=ways2+ways1;
+            ways2=ways1;
+            ways1=count;
+        }
+        return count;
+    }
+};
